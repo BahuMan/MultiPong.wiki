@@ -1,0 +1,5 @@
+JSON format:
+
+`{
+    "playerid": "uniquename"
+}`
