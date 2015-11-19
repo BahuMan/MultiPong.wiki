@@ -1,6 +1,6 @@
 JSON format:
 
-`{
-    "type":     "JoinRequest",
-    "playerid": "uniquename"
-}`
+    {
+        "type":     "JoinRequest",
+        "playerid": "uniquename"
+    }
