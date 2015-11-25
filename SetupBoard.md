@@ -7,7 +7,7 @@ JSON format:
         "NrPlayers": 3,
         "player": [
             {
-                "playerid": 1,
+                "playerid": "p1",
                 "GoalLeft": {
                     "x": 1,
                     "y": 1
@@ -16,10 +16,11 @@ JSON format:
                     "x": 2,
                     "y": 2
                 },
-                "width": 10
+                "paddlewidth": 10,
+                "paddleheight": 2
             },
             {
-                "playerid": 2,
+                "playerid": "p2",
                 "GoalLeft": {
                     "x": 3,
                     "y": 3
@@ -28,10 +29,11 @@ JSON format:
                     "x": 4,
                     "y": 4
                 },
-                "width": 10
+                "paddlewidth": 10,
+                "paddleheight": 2
             },
             {
-                "playerid": 3,
+                "playerid": "p3",
                 "GoalLeft": {
                     "x": 5,
                     "y": 5
@@ -40,7 +42,8 @@ JSON format:
                     "x": 6,
                     "y": 6
                 },
-                "width": 2
+                "paddlewidth": 10,
+                "paddleheight": 2
             }
         ],
         "NrWalls": 2,
@@ -54,7 +57,8 @@ JSON format:
                     "x": 8,
                     "y": 8
                 },
-                "width": 2
+                "paddlewidth": 10,
+                "paddleheight": 2
             },
             {
                 "from": {
@@ -65,7 +69,8 @@ JSON format:
                     "x": 0,
                     "y": 0
                 },
-                "width": 2
+                "paddlewidth": 10,
+                "paddleheight": 2
             }
         ]
     }
