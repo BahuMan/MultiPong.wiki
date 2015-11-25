@@ -56,9 +56,7 @@ JSON format:
                 "to": {
                     "x": 8,
                     "y": 8
-                },
-                "PaddleLength": 10,
-                "PaddleHeight": 2
+                }
             },
             {
                 "from": {
@@ -68,9 +66,7 @@ JSON format:
                 "to": {
                     "x": 0,
                     "y": 0
-                },
-                "paddlewidth": 10,
-                "paddleheight": 2
+                }
             }
         ]
     }
