@@ -16,8 +16,8 @@ JSON format:
                     "x": 2,
                     "y": 2
                 },
-                "paddlewidth": 10,
-                "paddleheight": 2
+                "PaddleLength": 10,
+                "PaddleHeight": 2
             },
             {
                 "playerid": "p2",
@@ -29,8 +29,8 @@ JSON format:
                     "x": 4,
                     "y": 4
                 },
-                "paddlewidth": 10,
-                "paddleheight": 2
+                "PaddleLength": 10,
+                "PaddleHeight": 2
             },
             {
                 "playerid": "p3",
@@ -42,8 +42,8 @@ JSON format:
                     "x": 6,
                     "y": 6
                 },
-                "paddlewidth": 10,
-                "paddleheight": 2
+                "PaddleLength": 10,
+                "PaddleHeight": 2
             }
         ],
         "NrWalls": 2,
@@ -57,8 +57,8 @@ JSON format:
                     "x": 8,
                     "y": 8
                 },
-                "paddlewidth": 10,
-                "paddleheight": 2
+                "PaddleLength": 10,
+                "PaddleHeight": 2
             },
             {
                 "from": {
